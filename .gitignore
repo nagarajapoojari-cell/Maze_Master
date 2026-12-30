@@ -1,0 +1,5 @@
+out/
+*.class
+*_backup.*
+.DS_Store
+Thumbs.db
