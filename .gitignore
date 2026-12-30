@@ -1,5 +1,7 @@
 out/
 *.class
+*.pptx
+MAZE_MASTER_Project_Presentation*
 *_backup.*
 .DS_Store
 Thumbs.db
