@@ -2,7 +2,8 @@
 
 A **Java Swing & Java2D** desktop labyrinth game featuring **3D extruded walls**, **3D shaded heroes**, procedural maze generation, shortest-path solving, **2-player competitive racing**, **in-maze power-ups**, a **PlayStation-inspired startup intro**, and a **mobile-ready HTML5 touch edition**.
 
-- **Live Web / Mobile Demo:** https://nagarajapoojari-cell.github.io/Maze_Master/
+- **Live Web / Mobile Demo (GitHub Pages):** https://nagarajapoojari-cell.github.io/Maze_Master/
+- **Instant Mirror Link (HTMLPreview):** https://htmlpreview.github.io/?https://github.com/nagarajapoojari-cell/Maze_Master/blob/main/index.html
 - **Repository:** https://github.com/nagarajapoojari-cell/Maze_Master
 
 ---
